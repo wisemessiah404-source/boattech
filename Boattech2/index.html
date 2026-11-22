@@ -1,0 +1,92 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOATTECH - By Eddie Tech</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#050a18;color:#fff}
+header{position:fixed;top:0;left:0;right:0;background:#050a18;padding:10px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222;z-index:100}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px}
+.logo img{width:50px;height:50px;border-radius:10px;object-fit:cover}
+.logo span{color:#00d4ff}
+nav{display:flex;gap:15px;font-size:13px;font-weight:700}
+.btn{background:#00d4ff;color:#000;padding:10px 20px;border-radius:30px;font-weight:800;text-decoration:none}
+.btn-green{background:#25D366;color:#fff}
+.hero{padding:130px 5% 60px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;max-width:1100px;margin:0 auto}
+.hero h1{font-size:44px;line-height:1.1}
+.hero h1 span{color:#00d4ff}
+.hero p{color:#cbd5e1;margin:15px 0 20px}
+.founder-img{width:100%;max-width:350px;height:400px;object-fit:cover;border-radius:20px;border:4px solid #00d4ff}
+section{padding:60px 5%;max-width:1100px;margin:0 auto}
+h2{font-size:32px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#0d152e;border:1px solid #1e2a4a;border-radius:18px;overflow:hidden}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:18px}
+.contact{background:linear-gradient(135deg,#00d4ff,#0077ff);border-radius:20px;padding:30px;text-align:center}
+footer{text-align:center;padding:25px;color:#94a3b8}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:1000}
+@media(max-width:768px){.hero{grid-template-columns:1fr}nav{display:none}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo"><img src="logo.png" alt="BOATTECH"> BOAT<span>TECH</span></div>
+<nav><a href="#services" style="color:#fff;text-decoration:none">Services</a><a href="#founder" style="color:#fff;text-decoration:none">Founder</a><a href="#contact" style="color:#fff;text-decoration:none">Contact</a></nav>
+<a class="btn" href="https://wa.me/232557009818">Order Now</a>
+</header>
+
+<div class="hero">
+<div>
+<h1>We Build The Future With <span>Robotics, Space & Technology</span></h1>
+<p>BOATTECH - Robotics, Tech Learning, Website Creations, Space Exploration, Engineering, Science and Computers.</p>
+<a class="btn" href="#services">View Our Work</a>
+<a class="btn btn-green" href="https://wa.me/232557009818?text=Hello%20BOATTECH">💬 WhatsApp Us</a>
+<p style="margin-top:20px">⭐ 100+ Students | 50+ Websites | 24/7 Support</p>
+</div>
+<div style="text-align:center">
+<img class="founder-img" src="eddie.jpg" alt="Eddie Tech">
+<h3 style="margin-top:10px">Eddie Tech</h3>
+<p style="color:#00d4ff;font-weight:700">FOUNDER & CEO - BOATTECH</p>
+<a href="https://wa.me/232557009818" style="color:#25D366;font-weight:800;text-decoration:none">💬 0557009818</a>
+</div>
+</div>
+
+<section id="services">
+<h2>What We Do 🚀</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80"><div class="card-body"><h3>🤖 Robotics</h3><p>AI robots, Arduino, drones and automation.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80"><div class="card-body"><h3>📚 Tech Learning</h3><p>Learn HTML, Python, AI, Computers from zero to pro.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"><div class="card-body"><h3>💼 Website Creations</h3><p>Business, portfolio and online shops that sell for you.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80"><div class="card-body"><h3>🚀 Space Exploration</h3><p>Rockets, satellites, Mars, NASA and SpaceX.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"><div class="card-body"><h3>⚙️ Tech Engineering</h3><p>Electrical, mechanical, civil and software engineering.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80"><div class="card-body"><h3>🔬 Science</h3><p>Physics, biology, chemistry and future energy.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"><div class="card-body"><h3>💻 Computers & AI</h3><p>Computers, AI tools and cyber security.</p></div></div>
+</div>
+</section>
+
+<section id="founder">
+<h2>Meet The Founder 👑</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center">
+<img src="eddie.jpg" style="width:100%;border-radius:20px;height:350px;object-fit:cover">
+<div><h3>Hi, I'm Eddie Tech</h3><p style="color:#94a3b8;margin:10px 0">I started BOATTECH to bring Robotics, Space, Engineering and Tech learning to Ghana and the whole world. When you message BOATTECH, you talk directly to me.</p><a class="btn btn-green" href="https://wa.me/232557009818">💬 Talk To Eddie</a></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Ready To Build Something Big? 🚀</h2>
+<p style="margin:10px 0 20px">Message BOATTECH now. We reply fast.</p>
+<a class="btn btn-green" href="https://wa.me/232557009818?text=Hello%20BOATTECH">💬 Chat on WhatsApp - 0557009818</a>
+<p style="margin-top:20px">📧 wisemessiah404@gmail.com<br>📧 intelligentman4000@gmail.com<br>📍 Ghana • Worldwide</p>
+</div>
+</section>
+
+<footer><img src="logo.png" style="width:70px;border-radius:10px"><br><b>BOATTECH © 2026 - Built by Eddie Tech</b><br>WhatsApp: 0557009818 | Email: wisemessiah404@gmail.com</footer>
+
+<a class="whatsapp" href="https://wa.me/232557009818">💬</a>
+</body>
+</html>
