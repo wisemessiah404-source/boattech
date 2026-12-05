@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BOATTECH - Ghana | Robotics, AI, Space, Engineering & Science</title>
+<meta name="description" content="BOATTECH Ghana - Robotics, AI Models, Space Exploration, Tech Engineering, Science, Computers & Technology Studies. Accra, Ghana.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#040816;color:#fff;line-height:1.6;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* TOP BAR */
+.topbar{background:#00d4ff;color:#000;text-align:center;padding:9px 10px;font-weight:900;font-size:13px;letter-spacing:1px}
+
+/* NAV - NOT STICKY TO STOP OVERLAP */
+nav{background:#020617;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:2px solid #00d4ff}
+.logo{display:flex;align-items:center;gap:13px}
+.logo-circle{width:60px;height:60px;background:linear-gradient(135deg,#00d4ff,#0066ff,#7c3aed);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;border:3px solid #fff;flex-shrink:0}
+.logo h1{font-size:28px;letter-spacing:1px;line-height:1}
+.logo h1 span{color:#00d4ff}
+.logo small{font-size:9px;letter-spacing:3px;color:#94a3b8}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap}
+.nav-links a{font-weight:700;font-size:14px}
+.nav-links a:hover{color:#00d4ff}
+.btn{background:#00d4ff;color:#000;padding:12px 22px;border-radius:30px;font-weight:900;display:inline-block;border:0;cursor:pointer;font-size:15px}
+.btn-white{background:#fff;color:#000;padding:12px 22px;border-radius:30px;font-weight:900;display:inline-block}
+.btn-outline{border:2px solid #00d4ff;color:#00d4ff;padding:10px 20px;border-radius:30px;font-weight:900;display:inline-block}
+
+/* HERO */
+.hero{padding:60px 5%;display:flex;gap:40px;align-items:center;background:linear-gradient(120deg,#001a33,#040816,#1a0033);flex-wrap:wrap}
+.hero-left{flex:1;min-width:300px}
+.hero-left .badge{background:#00d4ff33;border:1px solid #00d4ff;color:#00d4ff;padding:7px 14px;border-radius:30px;font-size:13px;font-weight:800;display:inline-block;margin-bottom:15px}
+.hero-left h2{font-size:56px;line-height:1.05}
+.hero-left h2 span{color:#00d4ff}
+.hero-left p{color:#cbd5e1;font-size:17px;margin:18px 0}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.hero-right{flex:1;min-width:300px;text-align:center}
+.hero-right img{width:100%;max-width:520px;border-radius:20px;border:4px solid #00d4ff;margin:0 auto}
+.hero-right p{color:#00d4ff;font-weight:900;margin-top:12px}
+.founder-card{background:#0b1628;border:1px solid #1e293b;border-radius:18px;padding:18px;display:flex;gap:16px;align-items:center;margin-top:22px}
+.founder-card img{width:85px;height:85px;border-radius:50%;object-fit:cover;border:3px solid #00d4ff;flex-shrink:0}
+.founder-card small{color:#00d4ff;font-weight:800;font-size:12px;letter-spacing:1px}
+.founder-card h3{font-size:20px;margin:3px 0}
+.founder-card p{font-size:14px;margin:0;color:#cbd5e1}
+
+/* STATS */
+.stats{padding:30px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;background:#040816}
+.stat{background:#00d4ff;color:#000;border-radius:16px;padding:22px;text-align:center}
+.stat h3{font-size:32px}
+.stat p{font-weight:700;font-size:14px}
+
+/* SECTION BASE - THIS STOPS OVERLAP */
+.section{padding:70px 5%}
+.section-dark{background:#071426}
+.section-purple{background:#0a0620}
+.section h2{font-size:38px;text-align:center;margin-bottom:10px}
+.section h2 span{color:#00d4ff}
+.section .sub{text-align:center;color:#94a3b8;max-width:700px;margin:0 auto 35px auto;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#0f1a30;border:1px solid #1e293b;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:20px;flex:1;display:flex;flex-direction:column}
+.card-body h3{color:#00d4ff;font-size:20px;margin-bottom:8px}
+.card-body p{color:#cbd5e1;font-size:14px;flex:1}
+.card-body a{color:#00d4ff;font-weight:900;margin-top:12px;display:inline-block}
+.card-body .price{background:#00d4ff;color:#000;font-weight:900;padding:6px 12px;border-radius:20px;display:inline-block;font-size:13px;margin-top:12px;align-self:flex-start}
+
+/* UNIVERSE BANNER */
+.universe{padding:80px 5%;text-align:center;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1600&q=80');background-size:cover;background-position:center}
+.universe h2{font-size:44px}
+.universe p{max-width:700px;margin:15px auto;font-size:17px;color:#e2e8f0}
+.universe .btn{margin-top:15px}
+
+/* AI MODELS SPECIAL */
+.ai-box{background:#0b1628;border:2px solid #7c3aed;border-radius:20px;padding:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ai-item{background:#120a2e;padding:20px;border-radius:16px;text-align:center}
+.ai-item h3{color:#c084fc;margin:10px 0 6px 0}
+.ai-item p{font-size:14px;color:#cbd5e1}
+
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why div{background:#0b1628;padding:24px;border-radius:18px;text-align:center;border:1px solid #1e293b}
+.why h3{color:#00d4ff;margin:10px 0 6px 0}
+.why p{font-size:14px;color:#cbd5e1}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;max-width:1000px;margin:0 auto}
+.contact-info{background:#00d4ff;color:#000;border-radius:20px;padding:30px}
+.contact-info h3{font-size:26px;margin-bottom:12px}
+.contact-info p{font-weight:700;margin:10px 0}
+.contact-info a{background:#000;color:#fff;padding:12px 20px;border-radius:30px;display:inline-block;margin:8px 8px 0 0;font-weight:900}
+form{background:#0b1628;padding:26px;border-radius:20px}
+form h3{margin-bottom:12px;color:#00d4ff}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:0;margin:8px 0;font-size:16px;font-family:inherit}
+form .btn{width:100%;text-align:center;margin-top:8px}
+
+/* FOOTER */
+footer{background:#020617;padding:35px 5%;text-align:center;color:#94a3b8}
+footer b{color:#fff}
+.social{margin:12px 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.social a{background:#0b1628;padding:10px 18px;border-radius:30px;font-weight:800;font-size:14px}
+
+/* MOBILE */
+@media(max-width:900px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:repeat(2,1fr)}
+.ai-box{grid-template-columns:1fr}
+.why{grid-template-columns:repeat(2,1fr)}
+.contact-grid{grid-template-columns:1fr}
+.hero-left h2{font-size:38px}
+.section h2{font-size:30px}
+.universe h2{font-size:32px}
+}
+@media(max-width:550px){
+.grid{grid-template-columns:1fr}
+.why{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr}
+.nav-links{display:none}
+.logo h1{font-size:22px}
+.founder-card{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">🇬🇭 BOATTECH • ACCRA, GHANA • ROBOTICS • AI • SPACE • ENGINEERING • SCIENCE • COMPUTERS</div>
+
+<nav>
+<div class="logo">
+<img src="logo.png" style="width:60px;height:60px;border-radius:50%;object-fit:cover;border:3px solid #00d4ff">
+<div><h1>BOAT<span>TECH</span></h1><small>GHANA • INNOVATION • FUTURE</small></div>
+</div>
+<div class="nav-links">
+<a href="#robotics">Robotics</a><a href="#ai">AI Models</a><a href="#space">Space</a><a href="#engineering">Engineering</a><a href="#science">Science</a><a href="#computers">Computers</a><a href="#studies">Studies</a><a href="#contact">Contact</a>
+</div>
+<a class="btn" href="https://wa.me/2335570009818">💬 WhatsApp</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-left">
+<span class="badge">✦ GHANA'S NEXT-GEN TECH COMPANY ✦</span>
+<h2>We Build The <span>Future.</span><br>Robotics • AI • Space • Science</h2>
+<p><b>BOATTECH</b> is Ghana's biggest technology business. We build robots, create AI models, explore space, engineer solutions, teach computers and power science for Africa and the World - from Accra to the Universe.</p>
+<div class="hero-btns">
+<a class="btn" href="#robotics">Explore Services →</a>
+<a class="btn-white" href="#portfolio">View Portfolio</a>
+<a class="btn-outline" href="https://wa.me/2335570009818">Chat on WhatsApp</a>
+</div>
+<div class="founder-card">
+<img src="eddie.jpg" alt="Eddie Wisemessiah Founder BOATTECH">
+<div><small>FOUNDER & CEO</small><h3>Eddie - Wisemessiah</h3><p>📍 Accra, Greater Accra, Ghana 🇬🇭<br>📱 0557009818<br>📧 wisemessiah404@gmail.com</p></div>
+</div>
+</div>
+<div class="hero-right">
+<img src="eddie.jpg" alt="Eddie Founder of BOATTECH">
+<p>🤖 FOUNDER OF BOATTECH • AI • ROBOTICS • INNOVATION</p>
+</div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+<div class="stat"><h3>120+</h3><p>Projects Built</p></div>
+<div class="stat"><h3>7+</h3><p>Tech Divisions</p></div>
+<div class="stat"><h3>24/7</h3><p>Support</p></div>
+<div class="stat"><h3>🇬🇭</h3><p>Accra, Ghana</p></div>
+</div>
+
+<!-- ROBOTICS -->
+<section class="section" id="robotics">
+<h2>🤖 <span>Robotics Technology</span></h2>
+<p class="sub">Smart robots, automation, drones and robotic arms for schools, businesses and industry in Ghana.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80"><div class="card-body"><h3>🤖 AI Robots</h3><p>Humanoid robots, AI assistants and smart robots that can talk, learn and help in school, home and business.</p><span class="price">Order Now</span><a href="https://wa.me/2335570009818?text=Hi%20Eddie,%20I%20want%20a%20Robot">Order a Robot →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=800&q=80"><div class="card-body"><h3>🚁 Drones</h3><p>Camera drones, delivery drones and farming drones. Learn to fly, film and build drones in Ghana.</p><span class="price">Learn & Buy</span><a href="https://wa.me/2335570009818?text=Hi%20Eddie,%20I%20want%20a%20Drone">Get a Drone →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"><div class="card-body"><h3>🦾 Robotic Arms</h3><p>Robotic arms for factories, schools and labs. Automation that saves time and money.</p><span class="price">Build Project</span><a href="https://wa.me/2335570009818?text=Hi%20Eddie,%20I%20want%20a%20Robotic%20Arm">Start Project →</a></div></div>
+</div>
+</section>
+
+<!-- AI MODELS -->
+<section class="section section-dark" id="ai">
+<h2>🧠 <span>AI Models by BOATTECH</span></h2>
+<p class="sub">We build AI that understands Ghana, Africa and the world. Chatbots, AI assistants, AI for business and education.</p>
+<div class="ai-box">
+<div class="ai-item"><div style="font-size:40px">💬</div><h3>BOAT AI Chatbot</h3><p>AI chatbot for your business website - answers customers 24/7 on WhatsApp and website.</p></div>
+<div class="ai-item"><div style="font-size:40px">🎓</div><h3>BOAT AI Teacher</h3><p>AI that teaches Maths, Science, Coding and English to students in Ghana, in simple English.</p></div>
+<div class="ai-item"><div style="font-size:40px">🏪</div><h3>BOAT AI Business</h3><p>AI for shops, schools and churches - sales, marketing, posters and customer service automatically.</p></div>
+</div>
+<div style="text-align:center;margin-top:25px"><a class="btn" href="https://wa.me/2335570009818?text=Hi%20Eddie,%20I%20want%20an%20AI%20Model">Build My AI Model →</a></div>
+</section>
+
+<!-- SPACE -->
+<section class="section" id="space">
+<h2>🚀 <span>Space Exploration</span></h2>
+<p class="sub">From Ghana to the Stars. Satellites, rockets, astronomy and space science.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=800&q=80"><div class="card-body"><h3>🛰️ Satellite Tech</h3><p>Learn how satellites work. Build mini-satellite models. GhanaSat-1 was just the beginning.</p><a href="https://wa.me/2335570009818">Explore Satellites →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"><div class="card-body"><h3>🌍 Space Data & AI</h3><p>Use space data for farming, weather, internet and mapping in Ghana with AI.</p><a href="https://wa.me/2335570009818">Learn Space Data →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=800&q=80"><div class="card-body"><h3>🔭 Astronomy</h3><p>Telescopes, planets, stars and the universe - explained simply for students and families.</p><a href="https://wa.me/2335570009818">Join Astronomy →</a></div></div>
+</div>
+</section>
+
+<!-- UNIVERSE BANNER -->
+<div class="universe">
+<h2>🌌 From Accra To The Universe</h2>
+<p>BOATTECH believes Ghana can lead space technology. We teach, build and inspire the next generation of African astronauts, engineers and scientists.</p>
+<a class="btn" href="https://wa.me/2335570009818?text=Hi%20Eddie,%20Tell%20me%20about%20Space">Join Space Program →</a>
+</div>
+
+<!-- ENGINEERING -->
+<section class="section section-purple" id="engineering">
+<h2>⚙️ <span>Tech Engineering</span></h2>
+<p class="sub">Electrical, Mechanical, Software & Civil Tech Engineering. We prototype, build and test real solutions.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80"><div class="card-body"><h3>⚡ Electrical Engineering</h3><p>Solar power, circuits, smart homes and electrical installations for homes and businesses.</p><a href="https://wa.me/2335570009818">Start Project →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?w=800&q=80"><div class="card-body"><h3>🔧 Mechanical Engineering</h3><p>Machines, 3D printing, prototyping and mechanical inventions built in Ghana.</p><a href="https://wa.me/2335570009818">Build Machine →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80"><div class="card-body"><h3>💻 Software Engineering</h3><p>Websites, apps, systems and software for schools, businesses and startups.</p><a href="https://wa.me/2335570009818">Build Software →</a></div></div>
+</div>
+</section>
+
+<!-- SCIENCE -->
+<section class="section" id="science">
+<h2>🔬 <span>Science & Innovation</span></h2>
+<p class="sub">Physics, Chemistry, Biology, AI Research, Experiments, Science Clubs & Innovation Labs.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80"><div class="card-body"><h3>🧪 Science Labs</h3><p>Fun experiments, science clubs and innovation labs for schools in Accra and all Ghana.</p><a href="https://wa.me/2335570009818">Join Science Lab →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80"><div class="card-body"><h3>🧬 Biology & Chemistry</h3><p>Learn biology, chemistry and physics with real experiments - not just theory.</p><a href="https://wa.me/2335570009818">Learn Science →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800&q=80"><div class="card-body"><h3>🧲 Physics & Innovation</h3><p>Invent, test and build - from simple machines to big innovations.</p><a href="https://wa.me/2335570009818">Start Inventing →</a></div></div>
+</div>
+</section>
+
+<!-- COMPUTERS -->
+<section class="section section-dark" id="computers">
+<h2>🖥️ <span>Computers</span></h2>
+<p class="sub">Computers, laptops, repairs, setups and computer training for students and businesses.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80"><div class="card-body"><h3>💻 Laptops & Computers</h3><p>Buy quality laptops, desktops and accessories. Setup, installation and advice in Accra.</p><a href="https://wa.me/2335570009818">Buy Computer →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=800&q=80"><div class="card-body"><h3>🔧 Computer Repairs</h3><p>Fast repairs - screen, battery, software, virus removal and upgrades.</p><a href="https://wa.me/2335570009818">Repair My Computer →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"><div class="card-body"><h3>🛡️ Cyber Security</h3><p>Protect your phone, computer and business from hackers. Learn Cyber Security with BOATTECH.</p><a href="https://wa.me/2335570009818">Secure Me →</a></div></div>
+</div>
+</section>
+
+<!-- TECHNOLOGY STUDIES -->
+<section class="section" id="studies">
+<h2>📚 <span>Technology Studies</span></h2>
+<p class="sub">Learn technology for free and for your career. New lessons every week from BOATTECH.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80"><div class="card-body"><h3>Coding - HTML, Python & AI</h3><p>Learn to code from zero. Build websites, apps and AI projects - even if you never coded before.</p><a href="https://wa.me/2335570009818">Join Coding Class →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80"><div class="card-body"><h3>🌐 Portfolio Websites</h3><p>Beautiful, fast portfolio & business websites for students, creators and companies.</p><a href="https://wa.me/2335570009818">Get My Website →</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80"><div class="card-body"><h3>📱 Digital Marketing & Design</h3><p>Graphic design, video editing, social media and digital marketing - skills that pay in Ghana.</p><a href="https://wa.me/2335570009818">Learn Design →</a></div></div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section section-dark" id="portfolio">
+<h2>🏆 <span>Our Portfolio</span></h2>
+<p class="sub">Websites & Projects We Built</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80"><div class="card-body"><h3>Tech Portfolio Website</h3><p>Modern portfolio for developers & students.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80"><div class="card-body"><h3>AI Business Website</h3><p>AI company website with chatbot & booking.</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"><div class="card-body"><h3>Cyber Security Platform</h3><p>Secure platform for schools & businesses.</p></div></div>
+</div>
+</section>
+
+<!-- WHY -->
+<section class="section">
+<h2>Why Choose <span>BOATTECH?</span></h2>
+<p class="sub">One Company. Every Technology.</p>
+<div class="why">
+<div><div style="font-size:36px">🇬🇭</div><h3>Made in Ghana</h3><p>Built in Accra, for Africa and the World.</p></div>
+<div><div style="font-size:36px">⚡</div><h3>Fast & Affordable</h3><p>Quality tech at Ghana prices. No wahala.</p></div>
+<div><div style="font-size:36px">🎓</div><h3>We Teach You</h3><p>We don't just build - we teach you how it works.</p></div>
+<div><div style="font-size:36px">💬</div><h3>24/7 WhatsApp</h3><p>Chat us anytime on 0557009818. We reply fast.</p></div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section-dark" id="about">
+<h2>About <span>BOATTECH</span></h2>
+<p class="sub" style="font-size:17px;line-height:1.8">BOATTECH was founded in Accra, Ghana by Eddie - Wisemessiah with one mission: <b style="color:#fff">Make Africa a leader in Technology.</b><br>We teach, we build, we invent. Whether you need a website, a robot, an AI model, a science project or a full tech business - BOATTECH is your partner.<br><br>📍 <b style="color:#fff">Location: Accra, Greater Accra, Ghana 🇬🇭 - Serving the World</b></p>
+<div style="text-align:center"><a class="btn" href="https://wa.me/2335570009818">Work With Us →</a></div>
+</section>
+
+<!-- CONTACT -->
+ <section id="game">
+<h2>🎮 BOAT-1: GALAXY HERO 🚀</h2>
+<p style="color:#94a3b8;margin:10px 0 20px">10 Planets. 10 Levels. 1 Hero. From Aqua to Omega — BOAT-1 saved the galaxy!</p>
+<img src="boat1-game.jpg" style="width:100%;border-radius:20px;border:3px solid #00d4ff">
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:15px;text-align:center;font-weight:800">
+<div style="background:#0d152e;padding:12px;border-radius:12px">🌊 1. Aqua</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">⚡ 2. Volt</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">🔥 3. Pyro</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">🌑 4. Umbra</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">🌪️ 5. Zephyr</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">❄️ 6. Frost</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">🌴 7. Terra</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">💎 8. Crystal</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">⭐ 9. Nova</div>
+<div style="background:#0d152e;padding:12px;border-radius:12px">👑 10. Omega</div>
+</div>
+<a class="btn" href="https://wa.me/232557009818?text=I%20want%20to%20play%20BOAT-1" style="display:inline-block;margin-top:20px">▶️ Play BOAT-1</a>
+</section>
+<section class="section" id="contact">
+<h2>Book Us / <span>Contact Us</span></h2>
+<p class="sub">Tell us what you need. We reply on WhatsApp fast.</p>
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Let's Build Something HUGE! 🚀</h3>
+<p>📍 Accra, Greater Accra, Ghana 🇬🇭</p>
+<p>📱 WhatsApp: 0557009818</p>
+<p>📧 Email: wisemessiah404@gmail.com</p>
+<p>👤 Founder: Eddie - Wisemessiah</p>
+<a href="https://wa.me/2335570009818">💬 WhatsApp Now</a>
+<a href="mailto:wisemessiah404@gmail.com">📧 Send Email</a>
+</div>
+<form id="bookForm">
+<h3>Send Us a Message</h3>
+<input id="fName" type="text" placeholder="Your Full Name" required>
+<input id="fPhone" type="text" placeholder="Your WhatsApp Number" required>
+<select id="fService"><option>What do you need?</option><option>Robotics Technology</option><option>AI Models</option><option>Space Exploration</option><option>Tech Engineering</option><option>Science Project</option><option>Computers</option><option>Technology Studies</option><option>Portfolio Website</option></select>
+<textarea id="fMsg" rows="4" placeholder="Tell us about your project..."></textarea>
+<button class="btn" type="submit">Send on WhatsApp →</button>
+</form>
+</div>
+</section>
+
+<footer>
+<b>© 2026 BOATTECH - Ghana</b><br>
+Robotics • AI Models • Space • Engineering • Science • Computers • Technology Studies<br>
+<div class="social">
+<a href="https://wa.me/2335570009818">💬 WhatsApp</a>
+<a href="mailto:wisemessiah404@gmail.com">📧 Email</a>
+<a href="#about">📍 Accra, Ghana</a>
+</div>
+Made with ❤️ in Ghana by Eddie - Wisemessiah<br>
+📱 0557009818 • 📧 wisemessiah404@gmail.com
+</footer>
+
+<script>
+document.getElementById('bookForm').addEventListener('submit', function(e){
+e.preventDefault();
+var name=document.getElementById('fName').value;
+var phone=document.getElementById('fPhone').value;
+var service=document.getElementById('fService').value;
+var msg=document.getElementById('fMsg').value;
+var text="Hello BOATTECH!%0A%0AName: "+encodeURIComponent(name)+"%0AWhatsApp: "+encodeURIComponent(phone)+"%0ANeed: "+encodeURIComponent(service)+"%0AMessage: "+encodeURIComponent(msg);
+window.open("https://wa.me/2335570009818?text="+text,"_blank");
+});
+</script>
+</body>
+</html>
